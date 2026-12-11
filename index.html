@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Memória em Jogo</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="container">
+    <header class="topo">
+      <p class="eyebrow">DESAFIO DE CONCENTRAÇÃO</p>
+      <h1>Memória em Jogo</h1>
+      <p>Encontre os seis pares e complete o desafio!</p>
+    </header>
+
+    <section class="painel" aria-label="Informações da partida">
+      <div class="indicador"><span>Movimentos</span><strong id="moves">0</strong></div>
+      <div class="indicador"><span>Pares</span><strong id="pairs">0/6</strong></div>
+      <button id="restart" class="botao" type="button">Reiniciar</button>
+    </section>
+
+    <section id="board" class="tabuleiro" aria-label="Tabuleiro do jogo da memória"></section>
+    <p id="message" class="mensagem" role="status" aria-live="polite">Escolha duas cartas para começar.</p>
+    <footer>Projeto Integrado • HTML5, CSS3 e JavaScript</footer>
+  </main>
+</body>
+</html>
